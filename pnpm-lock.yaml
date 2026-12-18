@@ -57,7 +57,7 @@ importers:
         specifier: ^3.15.4
         version: 3.21.8(magicast@0.5.3)
       '@ucla-library-monorepo/ucla-library-website-components':
-        specifier: workspace:^
+        specifier: workspace:*
         version: link:../vue-component-library
     devDependencies:
       '@nuxt/devtools':
@@ -4583,6 +4583,7 @@ packages:
   add-to-calendar-button@3.5.0:
     resolution: {integrity: sha512-hUi72gwoE7aVDB+ryFvne6wyAot7lXr5L3qca43OgDYjZ9vClFE8Xv8Kvi5u6Ai4sI5MD288X5x8gA00V9qUgQ==}
     engines: {node: '>=18.17.0', npm: '>=9.6.7'}
+    deprecated: Versions below v3 are deprecated. Migrate to add-to-calendar-button v3 or later for better performance, security, and compatibility.
 
   address@1.2.2:
     resolution: {integrity: sha512-4B/qKCfeE/ODUaAUpSwfzazo5x29WD4r3vXiWsB7I2mSDAihwEqKO+g8GELZUQSSAo5e1XTYh3ZVfLyxBc12nA==}
